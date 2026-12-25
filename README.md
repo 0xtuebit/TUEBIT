@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://tuebit.com/">Website</a> ·
   <a href="https://tuebit.com/what-is-tuebit/">What is TUEBIT?</a> ·
-  <a href="https://tuebit.com/m/film-1080.mp4">Film (2:39)</a> ·
+  <a href="https://www.youtube.com/watch?v=FQ6lEUjw8gk">Film (2:39)</a> ·
   <a href="mailto:support@tuebit.com">Support</a>
 </p>
 
